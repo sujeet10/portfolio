@@ -68,7 +68,20 @@ Save (commit) karte hi GitHub Actions site ko apne aap dobara banata hai (1–2 
 
 ---
 
-## 3. Galti ho jaye to
+## 3. Contact form ke message seedha Gmail mein (Web3Forms)
+
+Bina key ke "Send message" visitor ke liye Gmail (browser) kholta hai, aur visitor ko wahan Send dabana padta hai.
+Message seedha aapke inbox mein chahiye to:
+1. https://web3forms.com kholiye → apna email daal ke **Create Access Key** dabaiye.
+2. Gmail mein aayi **Access Key** copy kijiye.
+3. `public/content.json` mein `"formAccessKey": ""` ke quotes ke andar key paste kijiye:
+   `"formAccessKey": "a1b2c3d4-...."` → **Commit changes**.
+4. 2 minute baad form khud test kijiye: "Message sent ✓" dikhega aur Gmail mein email aayega
+   (pehli baar Spam folder bhi dekh lijiye).
+
+---
+
+## 4. Galti ho jaye to
 
 - Site pe **"The page content could not be loaded"** dikhe to `content.json` mein koi comma ya quote chhoot gaya hai.
   File ka text https://jsonlint.com pe paste karke check kijiye, woh line number bata dega.
