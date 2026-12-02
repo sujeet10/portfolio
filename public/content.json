@@ -4,12 +4,14 @@
     "title": "Salesforce Developer",
     "typedPrefix": "Specialising in",
     "typedRoles": [
-      "Agentforce",
-      "Apex & LWC",
-      "Data Cloud",
+      "Sales Cloud",
+      "Service Cloud",
       "Marketing Cloud",
-      "Experience Cloud",
-      "Field Service"
+      "Marketing Cloud Next",
+      "Data Cloud",
+      "Agentforce",
+      "Field Service",
+      "Experience Cloud"
     ],
     "tagline": "I build scalable Salesforce solutions with Apex, LWC, Flows and REST/SOAP integrations, and AI-driven automation with Agentforce, Prompt Builder and Data Cloud.",
     "badge": "5x Salesforce Certified",
