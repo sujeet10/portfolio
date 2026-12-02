@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
+import { ContentProvider } from './content'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
+import Expertise from './components/Expertise'
 import About from './components/About'
 import Experience from './components/Experience'
 import Projects from './components/Projects'
@@ -33,19 +35,22 @@ function App() {
   }, [isDarkMode])
 
   return (
-    <div className="min-h-screen bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100">
-      <Navbar isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
-      <main>
-        <Hero />
-        <About />
-        <Experience />
-        <Projects />
-        <Skills />
-        <Certifications />
-        <Contact />
-      </main>
-      <Footer />
-    </div>
+    <ContentProvider>
+      <div className="min-h-screen bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+        <Navbar isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
+        <main>
+          <Hero />
+          <Expertise />
+          <About />
+          <Experience />
+          <Projects />
+          <Skills />
+          <Certifications />
+          <Contact />
+        </main>
+        <Footer />
+      </div>
+    </ContentProvider>
   )
 }
 

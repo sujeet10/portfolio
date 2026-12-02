@@ -1,0 +1,201 @@
+{
+  "profile": {
+    "name": "Sujeet Kumar",
+    "title": "Salesforce Developer",
+    "typedRoles": [
+      "Salesforce Developer",
+      "Agentforce Developer",
+      "Marketing Cloud Developer",
+      "Data Cloud Specialist",
+      "Experience Cloud Developer"
+    ],
+    "tagline": "I build scalable Salesforce solutions with Apex, LWC, Flows and REST/SOAP integrations, and AI-driven automation with Agentforce, Prompt Builder and Data Cloud.",
+    "badge": "5x Salesforce Certified · Agentforce Specialist",
+    "location": "Noida, Uttar Pradesh, India",
+    "availability": "Open to new opportunities",
+    "email": "sujeetkumar06043@gmail.com",
+    "phone": "+91 8804157173",
+    "linkedin": "https://www.linkedin.com/in/sujeetkumar06043",
+    "github": "https://github.com/sujeet10",
+    "trailhead": "https://www.salesforce.com/trailblazer/sk10m",
+    "resume": "Sujeet_Kumar_Resume.pdf"
+  },
+
+  "stats": [
+    { "value": "4", "label": "Years of Salesforce experience" },
+    { "value": "5x", "label": "Salesforce certified" },
+    { "value": "10+", "label": "Client projects delivered" },
+    { "value": "Star Ranger", "label": "Trailhead rank" }
+  ],
+
+  "expertise": [
+    { "name": "Sales Cloud", "text": "Leads to cash: data model, automation, Apex and LWC", "color": "blue" },
+    { "name": "Service Cloud", "text": "Case management, Service Console, routing and SLAs", "color": "pink" },
+    { "name": "Agentforce", "text": "Agents, topics, custom actions and Prompt Builder", "color": "purple" },
+    { "name": "Data Cloud", "text": "Unified profiles, data streams and AI grounding", "color": "teal" },
+    { "name": "Marketing Cloud", "text": "Journey Builder, Email & Automation Studio", "color": "orange" },
+    { "name": "Marketing Cloud Next", "text": "AI-first campaigns and journeys on the Salesforce platform", "color": "red" },
+    { "name": "Experience Cloud", "text": "Customer and partner portals with LWC", "color": "indigo" },
+    { "name": "Field Service (FSL)", "text": "Service appointments, resources and scheduling", "color": "amber" }
+  ],
+
+  "about": [
+    "I am a Salesforce Developer with 4 years of experience designing and delivering CRM solutions across Sales Cloud, Service Cloud, Experience Cloud, Marketing Cloud and Field Service. I work end to end: data model, Apex and triggers, Lightning Web Components, Flows, integrations and deployments.",
+    "My recent focus is AI on Salesforce: Agentforce agents, topics, custom actions and Prompt Builder templates grounded in Data Cloud, plus Marketing Cloud Next for AI-driven campaigns. I also build REST/SOAP integrations between Salesforce, Marketing Cloud and external systems.",
+    "I care about clean, governor-limit-safe code, measurable impact and clear documentation, from the first sandbox build to the production release."
+  ],
+
+  "quickFacts": [
+    { "label": "Current role", "value": "Salesforce Developer, Cloudy Coders" },
+    { "label": "Focus", "value": "Apex · LWC · Agentforce · Data Cloud · SFMC" },
+    { "label": "Education", "value": "MCA, IMS Ghaziabad (2022)" },
+    { "label": "Location", "value": "Noida, India" }
+  ],
+
+  "experience": [
+    {
+      "role": "Salesforce Developer",
+      "company": "Cloudy Coders Software & Co.",
+      "period": "May 2026 – Present",
+      "color": "blue",
+      "points": [
+        "Design and build Salesforce solutions with Apex, Triggers, Batch Apex, LWC, SOQL and Flows across Sales Cloud and Service Cloud.",
+        "Configure and develop Agentforce agents, topics, actions, Prompt Builder templates and custom actions for AI-driven customer and employee assistance.",
+        "Build Experience Cloud portals and REST APIs that integrate Salesforce with external websites and middleware.",
+        "Field Service (FSL): service appointments, assigned resources, recurring appointments and technician assignment automation.",
+        "Manage deployments across Sandbox, UAT and Production with SFDX, Git and Change Sets, including post-deployment testing."
+      ]
+    },
+    {
+      "role": "Salesforce Developer",
+      "company": "CloudXperts / SaasWorx",
+      "period": "June 2022 – Oct 2025",
+      "color": "purple",
+      "points": [
+        "Developed Apex, Triggers, Batch and Schedulable Apex, LWC and Visualforce across Sales Cloud and Service Cloud.",
+        "Salesforce Marketing Cloud: Journey Builder, Email Studio, Automation Studio, Data Extensions; configured the Salesforce–Pardot connector and B2B Marketing Analytics.",
+        "Implemented Agentforce, Prompt Builder and Agent Actions on Salesforce Data Cloud for AI-driven service workflows.",
+        "Built REST/SOAP integrations between SFDC, SFMC and external systems.",
+        "Improved performance by optimising Apex logic, SOQL queries and automation."
+      ]
+    }
+  ],
+
+  "education": [
+    { "degree": "Master of Computer Applications (MCA)", "school": "IMS Ghaziabad", "period": "2019 – 2022" },
+    { "degree": "Bachelor of Computer Applications (BCA)", "school": "M D College, Patna", "period": "2015 – 2018" }
+  ],
+
+  "certifications": [
+    { "name": "Platform Developer I", "issuer": "Salesforce", "color": "blue" },
+    { "name": "Agentforce Specialist", "issuer": "Salesforce", "color": "purple" },
+    { "name": "AI Specialist", "issuer": "Salesforce", "color": "pink" },
+    { "name": "AI Associate", "issuer": "Salesforce", "color": "teal" },
+    { "name": "Salesforce Associate", "issuer": "Salesforce", "color": "orange" },
+    { "name": "Big Data Analyst", "issuer": "Certification", "color": "amber" }
+  ],
+
+  "projectFilters": ["All", "Agentforce", "Data Cloud", "Sales & Service Cloud", "Experience Cloud", "Marketing Cloud"],
+
+  "projects": [
+    {
+      "title": "Piramal Realty",
+      "subtitle": "Real estate CRM · SFDC, SFMC & Agentforce",
+      "color": "orange",
+      "categories": ["Agentforce", "Data Cloud", "Sales & Service Cloud", "Marketing Cloud"],
+      "description": "End-to-end Salesforce implementation for a real estate developer: LWC and Visualforce UI, Agentforce for AI case handling, Marketing Cloud journeys and Data Cloud with Prompt Builder.",
+      "highlights": ["~25% faster UI load after LWC optimisation", "~30% better performance from SOQL and Apex tuning", "Document generation with S-Docs and PDF Butler"],
+      "tech": ["Apex", "LWC", "Agentforce", "SFMC", "Data Cloud", "REST/SOAP"]
+    },
+    {
+      "title": "Bajaj Auto Credit Finance",
+      "subtitle": "IT HelpDesk on Experience Cloud",
+      "color": "indigo",
+      "categories": ["Experience Cloud", "Agentforce", "Sales & Service Cloud"],
+      "description": "IT HelpDesk on an Experience Cloud partner portal for an NBFC, integrated with Sales Cloud loan data, with Agentforce automating case creation and support workflows.",
+      "highlights": ["~30% less ticket handling time", "Secure OTP login with retry logic and encryption", "Custom actions, validation rules and email templates"],
+      "tech": ["Experience Cloud", "Agentforce", "LWC", "Apex", "Flows"]
+    },
+    {
+      "title": "QRC Valves",
+      "subtitle": "Agentforce SDR Agent",
+      "color": "purple",
+      "categories": ["Agentforce", "Sales & Service Cloud"],
+      "description": "SDR Agent for a global industrial valve distributor that manages Accounts, Contacts and Opportunities, answers FAQs from a PDF knowledge base and runs follow-ups.",
+      "highlights": ["~20% better follow-up efficiency", "Region-based quote rules (LATAM ≥ $20K, others ≥ $50K)", "Two-step nudge emails in business hours"],
+      "tech": ["Agentforce", "Prompt Builder", "Custom Topics", "Flows", "Triggers"]
+    },
+    {
+      "title": "Hans Product",
+      "subtitle": "Agentforce Service Agent",
+      "color": "pink",
+      "categories": ["Agentforce", "Sales & Service Cloud"],
+      "description": "Service Agent that handles customer queries and service requests, creates leads from conversations and answers product questions from knowledge articles.",
+      "highlights": ["Automatic lead creation from chats", "FAQ answers from knowledge articles"],
+      "tech": ["Agentforce", "Custom Actions", "Flows", "Apex", "LWC"]
+    },
+    {
+      "title": "eTaxServices",
+      "subtitle": "Agentforce Service Agent",
+      "color": "teal",
+      "categories": ["Agentforce", "Sales & Service Cloud"],
+      "description": "Service Agent for a tax services firm that answers client tax questions, handles service requests and creates leads from client interactions.",
+      "highlights": ["Automatic lead creation", "Knowledge-based FAQ answers"],
+      "tech": ["Agentforce", "Custom Actions", "Flows", "Apex"]
+    },
+    {
+      "title": "IFP",
+      "subtitle": "Employee-facing Agentforce agent",
+      "color": "blue",
+      "categories": ["Agentforce", "Sales & Service Cloud"],
+      "description": "Internal agent that lets employees create and update Accounts, Contacts, Opportunities, Tasks and Activities through conversation, with custom actions and instructions.",
+      "highlights": ["CRUD on core sales objects from chat", "Email notifications for key updates"],
+      "tech": ["Agentforce", "Custom Actions", "Flows", "Apex"]
+    },
+    {
+      "title": "GVK",
+      "subtitle": "Agriculture support programme",
+      "color": "green",
+      "categories": ["Sales & Service Cloud"],
+      "description": "Salesforce app for an organisation that trains and supports village farmers, with Visualforce pages, LWC components and batch processing.",
+      "highlights": ["Batch Apex with test coverage", "Custom data model for field programmes"],
+      "tech": ["LWC", "Visualforce", "Batch Apex", "Flows"]
+    },
+    {
+      "title": "Adissia",
+      "subtitle": "Real estate sales",
+      "color": "amber",
+      "categories": ["Sales & Service Cloud"],
+      "description": "Sales Cloud build for a residential plot developer: Visualforce pages, LWC components, Apex and branded email templates.",
+      "highlights": ["Custom UI for plot sales", "Branded email templates"],
+      "tech": ["Apex", "LWC", "Visualforce", "Email Templates"]
+    },
+    {
+      "title": "Slattery Auctions",
+      "subtitle": "Asset advisory & auctions",
+      "color": "red",
+      "categories": ["Sales & Service Cloud"],
+      "description": "Salesforce solution for an asset valuation and auction company operating across Australia and Asia Pacific, with Visualforce pages and LWC components.",
+      "highlights": ["LWC and Visualforce UI", "Apex with test classes"],
+      "tech": ["Apex", "LWC", "Visualforce"]
+    },
+    {
+      "title": "Marketing Cloud automation",
+      "subtitle": "SFMC journeys & segmentation",
+      "color": "orange",
+      "categories": ["Marketing Cloud"],
+      "description": "Customer journeys in Journey Builder with Email Studio, segmented campaigns with Data Extensions and Contact Builder, and scheduled automations.",
+      "highlights": ["Automated engagement journeys", "Audience segmentation"],
+      "tech": ["Journey Builder", "Email Studio", "Automation Studio", "Data Extensions"]
+    }
+  ],
+
+  "skillGroups": [
+    { "title": "Salesforce Development", "color": "blue", "skills": ["Apex", "Triggers", "Batch & Schedulable Apex", "Test Classes", "LWC", "Visualforce", "SOQL / SOSL", "Flows", "Validation Rules"] },
+    { "title": "Clouds", "color": "teal", "skills": ["Sales Cloud", "Service Cloud", "Experience Cloud", "Field Service (FSL)", "Data Cloud", "Marketing Cloud", "Marketing Cloud Next"] },
+    { "title": "Agentforce & AI", "color": "purple", "skills": ["Agentforce", "Agentforce Studio", "SDR Agent", "Service Agent", "Prompt Builder", "Agent Actions", "Custom Topics"] },
+    { "title": "Marketing Cloud", "color": "orange", "skills": ["Journey Builder", "Email Studio", "Automation Studio", "Contact Builder", "Data Extensions", "Pardot", "Marketing Cloud Next"] },
+    { "title": "Integration & DevOps", "color": "indigo", "skills": ["REST / SOAP APIs", "Postman", "SFDX", "Git & GitHub", "Change Sets", "Data Loader", "Workbench", "VS Code", "Jira"] },
+    { "title": "Web", "color": "pink", "skills": ["JavaScript (ES6+)", "React", "HTML5", "CSS3 / Tailwind"] }
+  ]
+}

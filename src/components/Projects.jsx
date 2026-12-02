@@ -1,10 +1,12 @@
 import { useState } from 'react'
-import { projectFilters, projects } from '../data'
+import { useContent } from '../useContent'
+import { tone } from '../palette'
 import Section from './Section'
 
 const Projects = () => {
+  const { projects, projectFilters } = useContent()
   const [filter, setFilter] = useState('All')
-  const shown = filter === 'All' ? projects : projects.filter((p) => p.categories.includes(filter))
+  const shown = filter === 'All' ? projects : projects.filter((p) => (p.categories || []).includes(filter))
 
   return (
     <Section
@@ -22,10 +24,10 @@ const Projects = () => {
             role="tab"
             aria-selected={filter === f}
             onClick={() => setFilter(f)}
-            className={`rounded-full px-4 py-2 text-sm font-medium transition ${
+            className={`rounded-full px-4 py-2 text-sm font-semibold transition ${
               filter === f
-                ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900'
-                : 'border border-slate-300 bg-white text-slate-700 hover:border-slate-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'
+                ? 'bg-gradient-to-r from-sky-500 via-violet-500 to-pink-500 text-white shadow-md shadow-violet-500/25'
+                : 'border border-slate-200 bg-white text-slate-700 hover:border-violet-300 hover:text-violet-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'
             }`}
           >
             {f}
@@ -34,33 +36,43 @@ const Projects = () => {
       </div>
 
       <div className="grid gap-6 md:grid-cols-2">
-        {shown.map((p) => (
-          <article
-            key={p.title}
-            className="flex flex-col rounded-xl border border-slate-200 bg-white p-6 transition hover:-translate-y-0.5 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900"
-          >
-            <h3 className="text-xl font-semibold text-slate-900 dark:text-white">{p.title}</h3>
-            <p className="mt-1 text-sm font-medium text-sky-700 dark:text-sky-400">{p.subtitle}</p>
-            <p className="mt-4 text-slate-700 dark:text-slate-300">{p.description}</p>
-            <ul className="mt-4 space-y-1.5">
-              {p.highlights.map((h) => (
-                <li key={h} className="flex gap-2 text-sm text-slate-700 dark:text-slate-300">
-                  <span className="text-emerald-600 dark:text-emerald-400">✓</span> {h}
-                </li>
-              ))}
-            </ul>
-            <div className="mt-auto flex flex-wrap gap-2 pt-5">
-              {p.tech.map((t) => (
-                <span
-                  key={t}
-                  className="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700 dark:bg-slate-800 dark:text-slate-300"
-                >
-                  {t}
-                </span>
-              ))}
-            </div>
-          </article>
-        ))}
+        {shown.map((p, i) => {
+          const t = tone(p.color, i)
+          return (
+            <article
+              key={p.title}
+              className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl dark:border-slate-800 dark:bg-slate-900"
+            >
+              <div className={`h-2 bg-gradient-to-r ${t.gradient}`} />
+              <div className="flex flex-1 flex-col p-6">
+                <div className="flex items-start gap-4">
+                  <span className={`flex h-12 w-12 flex-none items-center justify-center rounded-xl bg-gradient-to-br ${t.gradient} text-lg font-black text-white shadow-md`}>
+                    {p.title.charAt(0)}
+                  </span>
+                  <div>
+                    <h3 className="text-xl font-bold text-slate-900 dark:text-white">{p.title}</h3>
+                    <p className={`text-sm font-semibold ${t.text}`}>{p.subtitle}</p>
+                  </div>
+                </div>
+                <p className="mt-4 text-slate-700 dark:text-slate-300">{p.description}</p>
+                <ul className="mt-4 space-y-1.5">
+                  {(p.highlights || []).map((h) => (
+                    <li key={h} className="flex gap-2 text-sm font-medium text-slate-700 dark:text-slate-300">
+                      <span className="text-emerald-500">✔</span> {h}
+                    </li>
+                  ))}
+                </ul>
+                <div className="mt-auto flex flex-wrap gap-2 pt-5">
+                  {(p.tech || []).map((tech) => (
+                    <span key={tech} className={`rounded-md px-2.5 py-1 text-xs font-semibold ${t.soft}`}>
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </article>
+          )
+        })}
       </div>
     </Section>
   )
