@@ -20,7 +20,7 @@ const Avatar = ({ photo, name, className = 'h-40 w-40', textClass = 'text-5xl' }
           src={src}
           alt={name}
           onError={() => setFailed(true)}
-          className="h-full w-full rounded-full border-4 border-white object-cover dark:border-slate-900"
+          className="h-full w-full rounded-full border-4 border-white object-cover object-[50%_18%] dark:border-slate-900"
         />
       ) : (
         <div className={`flex h-full w-full items-center justify-center rounded-full border-4 border-white bg-gradient-to-br from-sky-500 via-violet-500 to-pink-500 font-black text-white dark:border-slate-900 ${textClass}`}>
