@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { useContent } from '../useContent'
 import { resumeHref, tone } from '../palette'
 import { CloudIcon, DownloadIcon, GitHubIcon, LinkedInIcon, PinIcon } from './Icons'
+import Avatar from './Avatar'
 
 // Types and deletes each role in turn (respects "reduce motion")
 const useTyped = (words) => {
@@ -53,6 +54,8 @@ const Hero = () => {
       </div>
 
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <div className="flex flex-col-reverse gap-10 lg:flex-row lg:items-center lg:justify-between">
+        <div className="min-w-0 flex-1">
         <div className="inline-flex items-center gap-2 rounded-full border border-violet-200 bg-white/80 px-4 py-1.5 text-sm font-semibold text-violet-700 shadow-sm backdrop-blur dark:border-violet-500/30 dark:bg-slate-900/70 dark:text-violet-300">
           <span className="relative flex h-2.5 w-2.5">
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
@@ -61,7 +64,7 @@ const Hero = () => {
           {profile.badge}
         </div>
 
-        <h1 className="mt-6 text-4xl font-black tracking-tight text-slate-900 sm:text-6xl lg:text-7xl dark:text-white">
+        <h1 className="mt-6 text-4xl font-black tracking-tight text-slate-900 sm:text-6xl dark:text-white">
           Hi, I&apos;m{' '}
           <span className="bg-gradient-to-r from-sky-500 via-violet-500 to-pink-500 bg-clip-text text-transparent">
             {profile.name}
@@ -124,6 +127,19 @@ const Hero = () => {
             className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-sky-400 to-blue-600 text-white shadow-md transition hover:-translate-y-0.5">
             <CloudIcon />
           </a>
+        </div>
+        </div>
+
+        {/* profile photo (or initials) */}
+        <div className="relative mx-auto lg:mx-0">
+          <div className="absolute -inset-6 animate-blob rounded-full bg-gradient-to-br from-sky-400/30 via-violet-400/30 to-pink-400/30 blur-2xl" />
+          <Avatar photo={profile.photo} name={profile.name} className="relative h-44 w-44 sm:h-64 sm:w-64 lg:h-80 lg:w-80" textClass="text-6xl sm:text-8xl" />
+          {profile.rankBadge && (
+            <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-gradient-to-r from-amber-400 to-orange-500 px-4 py-1.5 text-sm font-bold text-white shadow-lg">
+              {profile.rankBadge}
+            </span>
+          )}
+        </div>
         </div>
 
         <dl className="mt-14 grid grid-cols-2 gap-4 sm:grid-cols-4">

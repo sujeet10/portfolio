@@ -25,6 +25,17 @@ Save (commit) karte hi GitHub Actions site ko apne aap dobara banata hai (1–2 
 
 ---
 
+## 1b. Profile photo lagana / badalna
+
+1. Apni photo (JPG) ka naam rakhiye: `profile.jpg` (square photo sabse achhi lagti hai, jaise 600×600).
+2. https://github.com/sujeet10/portfolio/tree/main/public kholiye → **Add file → Upload files**.
+3. `profile.jpg` upload karke **Commit changes** dabaiye.
+4. 2 minute baad photo Hero aur About dono jagah dikhegi. Jab tak photo nahi hai, "SK" wala gola dikhta hai.
+
+PNG photo ho to `content.json` mein `"photo": "profile.jpg"` ko `"photo": "profile.png"` kar dijiye.
+
+---
+
 ## 2. Text badalna (experience, projects, skills, certifications …)
 
 1. https://github.com/sujeet10/portfolio/blob/main/public/content.json kholiye.

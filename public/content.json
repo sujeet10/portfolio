@@ -19,6 +19,8 @@
     "github": "https://github.com/sujeet10",
     "trailhead": "https://www.salesforce.com/trailblazer/sk10m",
     "resume": "Sujeet_Kumar_Resume.pdf",
+    "photo": "profile.jpg",
+    "rankBadge": "⭐ 5-Star Ranger",
     "formAccessKey": ""
   },
 
@@ -26,7 +28,7 @@
     { "value": "4", "label": "Years of Salesforce experience" },
     { "value": "5x", "label": "Salesforce certified" },
     { "value": "10+", "label": "Client projects delivered" },
-    { "value": "Star Ranger", "label": "Trailhead rank" }
+    { "value": "5-Star Ranger", "label": "Trailhead rank" }
   ],
 
   "expertise": [
@@ -46,10 +48,28 @@
     "I care about clean, governor-limit-safe code, measurable impact and clear documentation, from the first sandbox build to the production release."
   ],
 
+  "aboutHeadline": "4 years of turning business problems into Salesforce solutions",
+
+  "strengths": [
+    { "title": "End-to-end delivery", "text": "From requirements and data model to Apex, LWC, Flows, testing and production release.", "color": "blue" },
+    { "title": "AI on Salesforce", "text": "Agentforce agents, topics, custom actions and Prompt Builder, grounded in Data Cloud.", "color": "purple" },
+    { "title": "Integrations", "text": "REST/SOAP APIs connecting Salesforce, Marketing Cloud, portals and external websites.", "color": "teal" },
+    { "title": "Performance & quality", "text": "Governor-limit-safe code, tuned SOQL and Apex, test classes and clear documentation.", "color": "orange" }
+  ],
+
+  "achievements": [
+    { "value": "~30%", "label": "faster ticket handling with Agentforce (Bajaj Auto Credit)", "color": "indigo" },
+    { "value": "~30%", "label": "system performance gain from SOQL & Apex tuning (Piramal Realty)", "color": "orange" },
+    { "value": "~25%", "label": "faster UI load after LWC optimisation (Piramal Realty)", "color": "pink" },
+    { "value": "~20%", "label": "better sales follow-up efficiency with an SDR Agent (QRC Valves)", "color": "purple" }
+  ],
+
+  "industries": ["Real Estate", "Finance / NBFC", "Mortgages", "Manufacturing", "Tax Services", "Agriculture", "Auctions & Assets", "Consumer Products"],
+
   "quickFacts": [
     { "label": "Current role", "value": "Salesforce Developer, Cloudy Coders" },
     { "label": "Focus", "value": "Apex · LWC · Agentforce · Data Cloud · SFMC" },
-    { "label": "Education", "value": "MCA, IMS Ghaziabad (2022)" },
+    { "label": "Experience", "value": "4 years · 10+ client projects" },
     { "label": "Location", "value": "Noida, India" }
   ],
 
