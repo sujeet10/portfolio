@@ -6,7 +6,7 @@ import Section from './Section'
 const Certifications = () => {
   const { certifications, profile } = useContent()
   return (
-    <Section id="certifications" eyebrow="Certifications" title="Certified and still learning" tinted>
+    <Section id="certifications" eyebrow="Certifications" title="Certified and still learning">
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {certifications.map((c, i) => {
           const t = tone(c.color, i)

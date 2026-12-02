@@ -80,6 +80,7 @@ const Contact = () => {
       eyebrow="Contact"
       title="Let's work together"
       intro="Open to Salesforce developer roles and freelance projects. The fastest way to reach me is email or LinkedIn."
+      tinted
     >
       <div className="grid gap-10 lg:grid-cols-2">
         <ul className="space-y-4">

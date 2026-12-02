@@ -14,7 +14,6 @@ const Projects = () => {
       eyebrow="Projects"
       title="Client work"
       intro="Selected Salesforce projects across real estate, finance, manufacturing and services."
-      tinted
     >
       <div className="mb-8 flex flex-wrap gap-2" role="tablist" aria-label="Filter projects">
         {projectFilters.map((f) => (

@@ -5,7 +5,7 @@ import Section from './Section'
 const Experience = () => {
   const { experience } = useContent()
   return (
-    <Section id="experience" eyebrow="Experience" title="Where I've worked">
+    <Section id="experience" eyebrow="Experience" title="Where I've worked" tinted>
       <ol className="relative space-y-8 border-l-2 border-dashed border-violet-200 pl-6 sm:pl-10 dark:border-violet-500/30">
         {experience.map((job, i) => {
           const t = tone(job.color, i)

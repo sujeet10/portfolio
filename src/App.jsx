@@ -40,8 +40,8 @@ function App() {
         <Navbar isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
         <main>
           <Hero />
-          <Expertise />
           <About />
+          <Expertise />
           <Experience />
           <Projects />
           <Skills />

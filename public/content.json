@@ -2,15 +2,17 @@
   "profile": {
     "name": "Sujeet Kumar",
     "title": "Salesforce Developer",
+    "typedPrefix": "Specialising in",
     "typedRoles": [
-      "Salesforce Developer",
-      "Agentforce Developer",
-      "Marketing Cloud Developer",
-      "Data Cloud Specialist",
-      "Experience Cloud Developer"
+      "Agentforce",
+      "Apex & LWC",
+      "Data Cloud",
+      "Marketing Cloud",
+      "Experience Cloud",
+      "Field Service"
     ],
     "tagline": "I build scalable Salesforce solutions with Apex, LWC, Flows and REST/SOAP integrations, and AI-driven automation with Agentforce, Prompt Builder and Data Cloud.",
-    "badge": "5x Salesforce Certified · Agentforce Specialist",
+    "badge": "5x Salesforce Certified",
     "location": "Noida, Uttar Pradesh, India",
     "availability": "Open to new opportunities",
     "email": "sujeetkumar06043@gmail.com",

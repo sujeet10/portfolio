@@ -40,7 +40,7 @@ const useTyped = (words) => {
 }
 
 const Hero = () => {
-  const { profile, stats } = useContent()
+  const { profile, stats, certifications = [] } = useContent()
   const typed = useTyped(profile.typedRoles?.length ? profile.typedRoles : [profile.title])
 
   return (
@@ -71,13 +71,26 @@ const Hero = () => {
           </span>
         </h1>
 
-        <p className="mt-4 min-h-[2.5rem] text-2xl font-bold text-slate-700 sm:text-4xl dark:text-slate-200" aria-label={profile.title}>
-          I&apos;m a{' '}
-          <span className="bg-gradient-to-r from-violet-600 to-pink-600 bg-clip-text text-transparent dark:from-violet-400 dark:to-pink-400">
+        {/* fixed job title, always visible */}
+        <p className="mt-3 text-3xl font-extrabold text-slate-800 sm:text-5xl dark:text-slate-100">{profile.title}</p>
+
+        {/* rotating specialities */}
+        <p className="mt-3 min-h-[2rem] text-lg font-semibold text-slate-600 sm:text-2xl dark:text-slate-300">
+          {profile.typedPrefix || 'Specialising in'}{' '}
+          <span className="bg-gradient-to-r from-violet-600 to-pink-600 bg-clip-text font-bold text-transparent dark:from-violet-400 dark:to-pink-400">
             {typed}
           </span>
           <span className="ml-0.5 inline-block w-[3px] animate-pulse bg-violet-500 align-middle" style={{ height: '1em' }} />
         </p>
+
+        {/* top certifications */}
+        <div className="mt-4 flex flex-wrap gap-2">
+          {certifications.slice(0, 3).map((c, i) => (
+            <span key={c.name} className={`rounded-full px-3 py-1 text-xs font-bold sm:text-sm ${tone(c.color, i).soft}`}>
+              ✓ {c.name}
+            </span>
+          ))}
+        </div>
 
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-600 sm:text-xl dark:text-slate-300">{profile.tagline}</p>
 
@@ -133,7 +146,7 @@ const Hero = () => {
         {/* profile photo (or initials) */}
         <div className="relative mx-auto lg:mx-0">
           <div className="absolute -inset-6 animate-blob rounded-full bg-gradient-to-br from-sky-400/30 via-violet-400/30 to-pink-400/30 blur-2xl" />
-          <Avatar photo={profile.photo} name={profile.name} className="relative h-44 w-44 sm:h-64 sm:w-64 lg:h-80 lg:w-80" textClass="text-6xl sm:text-8xl" />
+          <Avatar photo={profile.photo} name={profile.name} className="relative h-32 w-32 sm:h-56 sm:w-56 lg:h-80 lg:w-80" textClass="text-4xl sm:text-7xl" />
           {profile.rankBadge && (
             <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-gradient-to-r from-amber-400 to-orange-500 px-4 py-1.5 text-sm font-bold text-white shadow-lg">
               {profile.rankBadge}
