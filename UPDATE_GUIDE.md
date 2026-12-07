@@ -10,18 +10,23 @@ Save (commit) karte hi GitHub Actions site ko apne aap dobara banata hai (1–2 
 
 ## 1. Naya Resume / CV lagana
 
-**Tarika A – same naam se upload (sabse aasaan)**
+**Tarika A – bas PDF upload kijiye (koi bhi naam)**
 1. https://github.com/sujeet10/portfolio/tree/main/public kholiye.
 2. Upar **Add file → Upload files** dabaiye.
-3. Apna naya PDF upload kijiye. Uska naam bilkul yahi hona chahiye: `Sujeet_Kumar_Resume.pdf`
-   (same naam ki file purani ko replace kar degi).
+3. Apna naya CV (PDF) upload kijiye. Naam kuch bhi ho sakta hai.
 4. Neeche **Commit changes** dabaiye.
+5. 1–2 minute baad website ke saare Resume / Download resume buttons naya CV kholenge.
+
+`public/` mein jo PDF **sabse baad mein upload** hui, wahi CV maani jati hai (deploy ke waqt
+`scripts/pick-latest-resume.mjs` ise apne aap chunta hai). Purani PDF hatana zaroori nahi.
+Purana CV wapas lagana ho to wahi purani file dobara upload kar dijiye.
 
 **Tarika B – Google Drive link**
 1. Google Drive pe CV upload karke "Anyone with the link → Viewer" share kijiye, link copy kijiye.
 2. `public/content.json` kholiye (step 2 dekhiye) aur `"resume"` ki value mein woh link daal dijiye:
    `"resume": "https://drive.google.com/file/d/....../view"`
-3. Aage se CV badalna ho to Drive pe hi file replace kijiye (Manage versions), site pe kuch nahi badalna padega.
+3. Jab tak yahan link hai, upload ki hui PDF nahi, Drive wala CV hi dikhega.
+   Aage se CV badalna ho to Drive pe hi file replace kijiye (Manage versions).
 
 ---
 

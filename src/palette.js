@@ -73,4 +73,4 @@ export const tone = (color, i = 0) => palette[color] || palette[order[i % order.
 
 // Resume: a file name in /public, or a full https:// link (e.g. Google Drive)
 export const resumeHref = (resume) =>
-  /^https?:\/\//i.test(resume || '') ? resume : `${import.meta.env.BASE_URL}${resume || 'Sujeet_Kumar_Resume.pdf'}`
+  /^https?:\/\//i.test(resume || '') ? resume : encodeURI(`${import.meta.env.BASE_URL}${resume || 'Sujeet_Kumar_Resume.pdf'}`)
